@@ -8,7 +8,6 @@ public class DemoVeterinaria {
         Scanner sc = new Scanner(System.in);
         ArrayList<PacienteMascota> listaAnimales = new ArrayList<>();
 
-        // Configuración de fechas para 2026
         int anioCampana = 2026;
         LocalDate fechaCaninos = LocalDate.of(anioCampana, Month.APRIL, 15);
         LocalDate fechaFelinos = LocalDate.of(anioCampana, Month.MAY, 10);
@@ -31,7 +30,6 @@ public class DemoVeterinaria {
             System.out.print("Peso (Kg): ");
             int peso = sc.nextInt();
 
-            // Guardar en la lista
             listaAnimales.add(new PacienteMascota(peso, mascota, dueno, fechas[i], especies[i]));
         }
 
